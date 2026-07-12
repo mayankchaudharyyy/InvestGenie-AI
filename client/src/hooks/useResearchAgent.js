@@ -1,5 +1,7 @@
 import { useState, useCallback } from 'react';
 
+const API_URL = import.meta.env.VITE_API_URL;
+
 export function useResearchAgent() {
   const [status, setStatus] = useState('idle'); // idle, researching, done, error
   const [currentStep, setCurrentStep] = useState(null);
@@ -15,7 +17,7 @@ export function useResearchAgent() {
     setError(null);
 
     try {
-      const response = await fetch('http://localhost:3000/api/research', {
+      const response = await fetch(`${API_URL}/api/research`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
