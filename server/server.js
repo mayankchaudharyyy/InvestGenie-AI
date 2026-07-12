@@ -37,6 +37,7 @@ app.post('/api/research', async (req, res) => {
     for await (const update of stream) {
       const nodeName = Object.keys(update)[0];
       
+      
       // Map node name to user-friendly step message
       const stepMessages = {
         intake: "Resolving company...",
