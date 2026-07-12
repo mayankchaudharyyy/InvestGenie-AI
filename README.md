@@ -109,3 +109,10 @@ flowchart TD
 <img width="1902" height="995" alt="Screenshot 2026-07-12 215514" src="https://github.com/user-attachments/assets/cc35c7e5-df85-431c-b82c-a4268a5bcfed" />
 
 
+- ### 2. Zomato:
+
+  <img width="1892" height="995" alt="image" src="https://github.com/user-attachments/assets/11d0dd35-2c70-44ad-84df-d071229937c0" />
+  <img width="1917" height="1001" alt="image" src="https://github.com/user-attachments/assets/71cb456e-0bec-48c8-a3fc-3b9725004c81" />
+
+
+
