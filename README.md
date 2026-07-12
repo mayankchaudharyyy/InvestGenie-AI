@@ -10,18 +10,6 @@ InvestGenie-AI is an AI-powered Investment Research Agent that takes a company n
 ### Prerequisites
 - Node.js (v18 or higher recommended)
 
-### Environment Variables
-Create a `.env` file in the `server` directory and paste your API keys below:
-```env
-GEMINI_API_KEY=AQ.Ab8RN6KmkIpQsI1igtE4ma0_rCNAHGb9Swwr4Va_I1i_eUYbkA
-TAVILY_API_KEY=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
-FMP_API_KEY=PBuH0XX1JGgbQpJ5d1WQBYT2WOJVPEbz
-GEMINI_PROFILE_API_KEY=AQ.Ab8RN6Jvmk4k7eduF4jer6_0Mtg4qZMEffnkQHBVZGpLnz3gFQ
-```
-*(Optional) Create a `.env` file in the `client` directory for local development:*
-```env
-VITE_API_URL=http://localhost:3000
-```
 
 ### Setup Steps
 1. **Clone the repository:**
@@ -112,8 +100,12 @@ flowchart TD
 - **No Login or Database**: I focused purely on the AI agent, so I didn't add user login or a database to save past searches.
 - **No Stock Charts**: I left out stock price charts to keep the focus strictly on the AI's research and final verdict.
 
-## Example runs — your agent’s output on a few companies of your choice
+## Example runs —  
 
-```
-(Add your example runs here)
-```
+
+- ### 1. InsideIIM:
+
+<img width="1907" height="1091" alt="Screenshot 2026-07-12 215504" src="https://github.com/user-attachments/assets/518926fe-c514-4240-a2a2-5857b6466e3f" />
+<img width="1902" height="995" alt="Screenshot 2026-07-12 215514" src="https://github.com/user-attachments/assets/cc35c7e5-df85-431c-b82c-a4268a5bcfed" />
+
+
