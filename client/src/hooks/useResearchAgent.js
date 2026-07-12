@@ -17,7 +17,7 @@ export function useResearchAgent() {
     setError(null);
 
     try {
-      const response = await fetch(`${API_URL}/api/research`, {
+      const response = await fetch(`http://13.206.142.181:3000/api/research`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
