@@ -18,3 +18,4 @@ async function test() {
   await fetchFMP("income-statement", "AAPL");
 }
 test();
+

@@ -94,3 +94,4 @@ export function useResearchAgent() {
 
   return { status, currentStep, completedSteps, result, error, startResearch, reset };
 }
+

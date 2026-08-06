@@ -275,3 +275,4 @@ export function ResultsScreen({ result, onReset }) {
     </div>
   );
 }
+

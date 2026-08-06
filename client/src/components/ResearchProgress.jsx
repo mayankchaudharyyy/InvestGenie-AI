@@ -87,3 +87,4 @@ export function ResearchProgress({ currentStep, completedSteps }) {
     </div>
   );
 }
+
